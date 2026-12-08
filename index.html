@@ -1,380 +1,111 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>别馆 · 鹿之精萃，硒之润养，养就从容人生</title>
-    <meta name="description" content="别馆汇集鹿萃食补品与植物硒蛋白，源自江苏沭阳梅花鹿养殖，兼顾传统滋养理念与自然营养补给。">
-    <link rel="icon" type="image/png" href="logo.png">
-    <style>
-        :root {
-            --bg-primary: #F8F6F0;      /* 温润宣纸米白 */
-            --bg-card: #FFFFFF;         /* 纯净卡片底色 */
-            --bg-accent: #EFECE4;       /* 浅茶褐辅色 */
-            --text-main: #2B302C;       /* 墨韵深灰 */
-            --text-muted: #646B66;      /* 烟雨浅灰 */
-            --brand-green: #2E4E3F;     /* 远山黛绿 */
-            --brand-green-hover: #213A2E;
-            --brand-gold: #C68346;      /* 呼应Logo的暖鹿橙金 */
-            --border-light: rgba(46, 78, 63, 0.12);
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>别馆 · 鹿之精萃，硒之润养，养就从容人生</title>
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+:root{--bg:#F8F6F0;--card:#FFF;--accent:#EFECE4;--text:#2B302C;--muted:#646B66;--green:#2E4E3F;--gold:#C68346;--line:rgba(46,78,63,.12)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+header{position:sticky;top:0;z-index:99;background:rgba(248,246,240,.95);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green)}
+.logo img{width:46px;height:46px;border-radius:8px;object-fit:cover;border:1px solid var(--line)}
+.logo b{font-family:"Songti SC",serif;font-size:21px;letter-spacing:3px;display:block;line-height:1.2}
+.logo small{font-size:11px;color:var(--gold);letter-spacing:1px}
+.links{display:flex;gap:24px;align-items:center}
+.links a{text-decoration:none;color:var(--text);font-size:15px}
+.links .cta{background:var(--green);color:#fff;padding:8px 18px;border-radius:4px;font-size:14px}
+.hero{max-width:1100px;margin:0 auto;padding:68px 24px 76px;text-align:center}
+.hero img{width:120px;height:120px;border-radius:16px;object-fit:cover;margin-bottom:20px;box-shadow:0 8px 24px rgba(46,78,63,.08)}
+.tag{display:inline-block;font-size:13px;letter-spacing:3px;color:var(--gold);border:1px solid rgba(198,131,70,.4);padding:4px 16px;border-radius:20px;margin-bottom:20px}
+h1{font-family:"Songti SC",serif;font-size:clamp(26px,4.5vw,42px);color:var(--green);letter-spacing:2px;line-height:1.4;margin-bottom:20px}
+.hero p{max-width:660px;margin:0 auto 36px;font-size:16px;color:var(--muted);line-height:1.9}
+.btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.btn1,.btn2{padding:13px 30px;border-radius:4px;text-decoration:none;font-size:16px;letter-spacing:1px}
+.btn1{background:var(--green);color:#fff}.btn2{border:1px solid var(--green);color:var(--green)}
+.sec{padding:72px 24px}.wrap{max-width:1100px;margin:0 auto}
+.hd{text-align:center;margin-bottom:48px}
+.hd h2{font-family:"Songti SC",serif;font-size:28px;color:var(--green);letter-spacing:2px;margin-bottom:10px}
+.hd i{display:block;width:44px;height:2px;background:var(--gold);margin:0 auto 14px}
+.hd p{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);padding:32px 28px;border-radius:8px;border:1px solid var(--line)}
+.card span{font-family:"Songti SC",serif;font-size:13px;color:var(--gold);letter-spacing:2px;display:block;margin-bottom:10px}
+.card h3{font-size:19px;color:var(--green);margin-bottom:10px}
+.card p{font-size:15px;color:var(--muted)}
+.alt{background:var(--accent)}
+.pbox{background:var(--card);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.pban{height:210px;background:linear-gradient(135deg,#2E4E3F,#3F6653);color:#F8F6F0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
+.pban.g{background:linear-gradient(135deg,#A36A36,#C68346)}
+.pban b{font-family:"Songti SC",serif;font-size:25px;letter-spacing:4px;margin-bottom:6px}
+.pinfo{padding:28px}
+.pinfo h3{font-family:"Songti SC",serif;font-size:21px;color:var(--green);margin-bottom:10px}
+.pinfo p{font-size:15px;color:var(--muted);margin-bottom:16px}
+.tags span{display:inline-block;font-size:12px;color:var(--green);background:var(--bg);padding:4px 10px;border-radius:4px;border:1px solid var(--line);margin:0 6px 6px 0}
+.cbox{max-width:640px;margin:0 auto;background:var(--card);padding:44px 28px;border-radius:10px;border:1px solid var(--line);text-align:center}
+.cbox h2{font-family:"Songti SC",serif;font-size:26px;color:var(--green);margin-bottom:12px}
+.cbox p{color:var(--muted);font-size:15px;margin-bottom:28px}
+.wx{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:var(--bg);border:1px dashed var(--gold);padding:14px 24px;border-radius:6px;flex-wrap:wrap}
+.wx b{font-size:19px;color:var(--green);user-select:all}
+.wx button{background:var(--gold);color:#fff;border:none;padding:8px 16px;border-radius:4px;font-size:14px;cursor:pointer}
+#tip{display:block;font-size:13px;color:var(--green);min-height:20px;margin-top:12px}
+footer{text-align:center;padding:32px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer img{width:34px;height:34px;border-radius:6px;margin-bottom:8px;object-fit:cover}
+@media(max-width:640px){.links a:not(.cta){display:none}.hero{padding:48px 20px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a href="#" class="logo"><img src="logo.png" alt="别馆"><div><b>别馆</b><small>江苏沭阳梅花鹿养殖</small></div></a>
+<div class="links"><a href="#about">品牌理念</a><a href="#series">甄选系列</a><a href="#contact" class="cta">预约咨询</a></div>
+</div></header>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<div class="hero">
+<img src="logo.png" alt="别馆Logo"><br>
+<span class="tag">自然食补 · 温润日常</span>
+<h1>别馆，鹿之精萃，硒之润养，<br>养就从容人生</h1>
+<p>汇集鹿萃食补品与植物硒蛋白，兼顾传统滋养理念与自然营养补给。适合崇尚天然、习惯长期做好日常养护的人群。</p>
+<div class="btns"><a href="#contact" class="btn1">添加微信了解食补方案</a><a href="#about" class="btn2">探索别馆六大匠心</a></div>
+</div>
 
-        html {
-            scroll-behavior: smooth;
-        }
+<section id="about" class="sec"><div class="wrap">
+<div class="hd"><h2>六重匠心 · 守护自然本味</h2><i></i><p>从道地甄选到温和萃取，让每一次日常补给都安心可溯</p></div>
+<div class="grid">
+<div class="card"><span>壹 · 源材</span><h3>甄选鹿源菁材</h3><p>依托江苏沭阳梅花鹿养殖源头，严选鹿系列原料，遵循传统食补思路，保留自然本味。</p></div>
+<div class="card"><span>贰 · 补给</span><h3>植物硒蛋白营养补给</h3><p>提取植物源硒蛋白，作为日常膳食营养的补充选择。</p></div>
+<div class="card"><span>叁 · 安心</span><h3>原料溯源可查</h3><p>建立原料信息记录，让每一份好物来源清晰可追溯。</p></div>
+<div class="card"><span>肆 · 工艺</span><h3>匠心工艺萃取</h3><p>采用温和加工方式，尽量留存原料本身的营养特质。</p></div>
+<div class="card"><span>伍 · 搭配</span><h3>一站式调养好物</h3><p>鹿萃系列搭配植物硒蛋白，满足不同食补偏好选择。</p></div>
+<div class="card"><span>陆 · 陪伴</span><h3>贴心咨询服务</h3><p>提供产品基础介绍，帮您了解适合自己的食补方案。</p></div>
+</div></div></section>
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", serif, sans-serif;
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            line-height: 1.75;
-            -webkit-font-smoothing: antialiased;
-        }
+<section id="series" class="sec alt"><div class="wrap">
+<div class="hd"><h2>别馆双萃 · 日常调养系列</h2><i></i><p>传统东方食补与现代植物营养的自然融合</p></div>
+<div class="grid">
+<div class="pbox"><div class="pban"><b>鹿萃食补系列</b><small>江苏沭阳梅花鹿养殖 · 温润滋养</small></div>
+<div class="pinfo"><h3>别馆 · 鹿萃食补品</h3><p>甄选鹿源菁材，以温和工艺锁住自然本味，适合注重日常温和调理、崇尚天然食补的人群长期享用。</p>
+<div class="tags"><span>严选鹿源</span><span>温和萃取</span><span>来源可溯</span></div></div></div>
+<div class="pbox"><div class="pban g"><b>植物硒蛋白系列</b><small>植物源提取 · 膳食营养补充</small></div>
+<div class="pinfo"><h3>别馆 · 植物硒蛋白</h3><p>提取自天然植物源的优质硒蛋白，轻松融入日常三餐膳食结构，为现代快节奏生活提供稳妥营养支持。</p>
+<div class="tags"><span>植物源提取</span><span>日常膳食补给</span><span>纯净配方</span></div></div></div>
+</div></div></section>
 
-        /* 顶部导航栏 */
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(248, 246, 240, 0.94);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-light);
-        }
+<section id="contact" class="sec"><div class="wrap"><div class="cbox">
+<h2>咨询专属日常食补方案</h2>
+<p>欢迎添加「别馆」客服微信，获取产品详细规格、原料溯源信息及搭配建议</p>
+<div class="wx"><span>微信号：</span><b id="wxId">xxw17895105690</b><button onclick="cp()">一键复制微信号</button></div>
+<span id="tip"></span>
+</div></div></section>
 
-        .nav-container {
-            max-width: 1120px;
-            margin: 0 auto;
-            padding: 12px 24px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+<footer><img src="logo.png" alt="别馆"><p>© 2026 别馆 · 江苏沭阳梅花鹿养殖 | 鹿之精萃，硒之润养，养就从容人生</p></footer>
 
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--brand-green);
-        }
-
-        .brand-logo img {
-            width: 48px;
-            height: 48px;
-            border-radius: 8px;
-            object-fit: cover;
-            border: 1px solid var(--border-light);
-        }
-
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .brand-name {
-            font-family: "Songti SC", "SimSun", serif;
-            font-size: 21px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            line-height: 1.2;
-        }
-
-        .brand-sub {
-            font-size: 11px;
-            color: var(--brand-gold);
-            letter-spacing: 1px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 28px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-main);
-            font-size: 15px;
-            transition: color 0.25s;
-        }
-
-        .nav-links a:hover {
-            color: var(--brand-gold);
-        }
-
-        .nav-cta {
-            background-color: var(--brand-green);
-            color: #FFFFFF !important;
-            padding: 8px 18px;
-            border-radius: 4px;
-            font-size: 14px !important;
-        }
-
-        .nav-cta:hover {
-            background-color: var(--brand-green-hover);
-        }
-
-        /* 首屏主视觉 Hero */
-        .hero {
-            max-width: 1120px;
-            margin: 0 auto;
-            padding: 72px 24px 80px;
-            text-align: center;
-        }
-
-        .hero-logo-wrap {
-            margin-bottom: 24px;
-        }
-
-        .hero-logo-wrap img {
-            width: 124px;
-            height: 124px;
-            border-radius: 16px;
-            object-fit: cover;
-            box-shadow: 0 10px 28px rgba(46, 78, 63, 0.08);
-            border: 1px solid rgba(198, 131, 70, 0.25);
-        }
-
-        .hero-tag {
-            display: inline-block;
-            font-size: 13px;
-            letter-spacing: 3px;
-            color: var(--brand-gold);
-            border: 1px solid rgba(198, 131, 70, 0.4);
-            padding: 5px 16px;
-            border-radius: 20px;
-            margin-bottom: 22px;
-        }
-
-        .hero h1 {
-            font-family: "Songti SC", "SimSun", serif;
-            font-size: clamp(28px, 4.5vw, 44px);
-            font-weight: 700;
-            color: var(--brand-green);
-            letter-spacing: 2px;
-            line-height: 1.4;
-            margin-bottom: 24px;
-        }
-
-        .hero p {
-            max-width: 680px;
-            margin: 0 auto 40px;
-            font-size: 17px;
-            color: var(--text-muted);
-            line-height: 1.9;
-        }
-
-        .hero-actions {
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-            flex-wrap: wrap;
-        }
-
-        .btn-primary {
-            background-color: var(--brand-green);
-            color: #FFFFFF;
-            padding: 14px 32px;
-            border-radius: 4px;
-            text-decoration: none;
-            font-size: 16px;
-            letter-spacing: 1px;
-            transition: all 0.25s;
-        }
-
-        .btn-primary:hover {
-            background-color: var(--brand-green-hover);
-            transform: translateY(-1px);
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            color: var(--brand-green);
-            padding: 14px 32px;
-            border-radius: 4px;
-            text-decoration: none;
-            font-size: 16px;
-            letter-spacing: 1px;
-            border: 1px solid var(--brand-green);
-            transition: all 0.25s;
-        }
-
-        .btn-outline:hover {
-            background-color: rgba(46, 78, 63, 0.06);
-        }
-
-        /* 通用区块样式 */
-        section {
-            padding: 76px 24px;
-        }
-
-        .container {
-            max-width: 1120px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 56px;
-        }
-
-        .section-header h2 {
-            font-family: "Songti SC", "SimSun", serif;
-            font-size: 30px;
-            color: var(--brand-green);
-            letter-spacing: 2px;
-            margin-bottom: 12px;
-        }
-
-        .section-divider {
-            width: 48px;
-            height: 2px;
-            background-color: var(--brand-gold);
-            margin: 0 auto 16px;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 15px;
-        }
-
-        /* 核心优势 6 宫格卡片 */
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-            gap: 28px;
-        }
-
-        .feature-card {
-            background: var(--bg-card);
-            padding: 36px 30px;
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            transition: transform 0.25s, box-shadow 0.25s;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 30px rgba(46, 78, 63, 0.07);
-        }
-
-        .feature-num {
-            font-family: "Songti SC", serif;
-            font-size: 14px;
-            color: var(--brand-gold);
-            letter-spacing: 2px;
-            margin-bottom: 12px;
-            display: block;
-        }
-
-        .feature-card h3 {
-            font-size: 20px;
-            color: var(--brand-green);
-            margin-bottom: 12px;
-            font-weight: 600;
-        }
-
-        .feature-card p {
-            font-size: 15px;
-            color: var(--text-muted);
-            line-height: 1.8;
-        }
-
-        /* 双萃系列产品展示区 */
-        .products-section {
-            background-color: var(--bg-accent);
-        }
-
-        .products-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 32px;
-        }
-
-        .product-box {
-            background: var(--bg-card);
-            border-radius: 8px;
-            overflow: hidden;
-            border: 1px solid var(--border-light);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .product-img-placeholder {
-            height: 240px;
-            background: linear-gradient(135deg, #2E4E3F 0%, #3F6653 100%);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #F8F6F0;
-            padding: 24px;
-            text-align: center;
-        }
-
-        .product-img-placeholder.gold-theme {
-            background: linear-gradient(135deg, #A36A36 0%, #C68346 100%);
-        }
-
-        .product-img-placeholder span {
-            font-family: "Songti SC", serif;
-            font-size: 26px;
-            letter-spacing: 4px;
-            margin-bottom: 8px;
-        }
-
-        .product-img-placeholder small {
-            font-size: 13px;
-            opacity: 0.9;
-            letter-spacing: 1px;
-        }
-
-        .product-info {
-            padding: 32px;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .product-info h3 {
-            font-family: "Songti SC", serif;
-            font-size: 22px;
-            color: var(--brand-green);
-            margin-bottom: 12px;
-        }
-
-        .product-info p {
-            font-size: 15px;
-            color: var(--text-muted);
-            margin-bottom: 20px;
-        }
-
-        .product-tags {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .product-tags span {
-            font-size: 12px;
-            color: var(--brand-green);
-            background: var(--bg-primary);
-            padding: 4px 12px;
-            border-radius: 4px;
-            border: 1px solid var(--border-light);
-        }
-
-        /* 底部微信咨询转化区 */
-        .contact-section {
-            text-align: center;
-        }
-
-        .contact-card {
-
+<script>
+function cp(){var t=document.getElementById('wxId').innerText,p=document.getElementById('tip');
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){p.innerText='已复制微信号：'+t+'，请打开微信添加好友'})}
+else{var i=document.createElement('input');i.value=t;document.body.appendChild(i);i.select();document.execCommand('copy');document.body.removeChild(i);p.innerText='已复制微信号：'+t+'，请打开微信添加好友'}}
+</script>
+</body>
+</html>

@@ -8,7 +8,7 @@
 <meta name="keywords" content="别馆,江苏沭阳梅花鹿养殖,鹿茸血酒,鹿茸酒,三界牌,鹿角盘,鹿鞭,植物硒蛋白,日常食补">
 <link rel="icon" type="image/png" href="logo.png">
 <style>
-:root{--bg:#F8F6F0;--card:#FFF;--accent:#EFECE4;--text:#2B302C;--muted:#646B66;--green:#2E4E3F;--gold:#C68346;--line:rgba(46,78,63,.12)}
+:root{--bg:#F8F6F0;--card:#FFF;--accent:#EFECE4;--text:#2B302C;--muted:#fff;--green:#2E4E3F;--gold:#C68346;--line:rgba(46,78,63,.12)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
 header{position:sticky;top:0;z-index:99;background:rgba(248,246,240,.95);border-bottom:1px solid var(--line)}
@@ -20,14 +20,23 @@ header{position:sticky;top:0;z-index:99;background:rgba(248,246,240,.95);border-
 .links{display:flex;gap:24px;align-items:center}
 .links a{text-decoration:none;color:var(--text);font-size:15px}
 .links .cta{background:var(--green);color:#fff;padding:8px 18px;border-radius:4px;font-size:14px}
-.hero{max-width:1120px;margin:0 auto;padding:64px 24px 72px;text-align:center}
-.hero img{width:116px;height:116px;border-radius:16px;object-fit:cover;margin-bottom:20px;box-shadow:0 8px 24px rgba(46,78,63,.08)}
-.tag{display:inline-block;font-size:13px;letter-spacing:3px;color:var(--gold);border:1px solid rgba(198,131,70,.4);padding:4px 16px;border-radius:20px;margin-bottom:20px}
-h1{font-family:"Songti SC",serif;font-size:clamp(26px,4.5vw,42px);color:var(--green);letter-spacing:2px;line-height:1.4;margin-bottom:20px}
-.hero p{max-width:660px;margin:0 auto 36px;font-size:16px;color:var(--muted);line-height:1.9}
+.hero{
+    max-width:100%;
+    margin:0 auto;
+    padding:90px 24px 100px;
+    text-align:center;
+    /* 梅花鹿背景 */
+    background: linear-gradient(rgba(43, 48, 44, 0.45), rgba(43, 48, 44, 0.45)), url("deer-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color:#fff;
+}
+.tag{display:inline-block;font-size:15px;letter-spacing:3px;color:#fff;border:1px solid rgba(255,255,255,.55);padding:5px 18px;border-radius:20px;margin-bottom:24px}
+h1{font-family:"Songti SC",serif;font-size:clamp(30px,5.5vw,50px);color:#fff;letter-spacing:2px;line-height:1.4;margin-bottom:24px}
+.hero p{max-width:700px;margin:0 auto 40px;font-size:18px;color:#fff;line-height:1.9}
 .btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
-.btn1,.btn2{padding:13px 30px;border-radius:4px;text-decoration:none;font-size:16px;letter-spacing:1px}
-.btn1{background:var(--green);color:#fff}.btn2{border:1px solid var(--green);color:var(--green)}
+.btn1,.btn2{padding:14px 32px;border-radius:4px;text-decoration:none;font-size:17px;letter-spacing:1px}
+.btn1{background:var(--green);color:#fff}.btn2{border:1px solid #fff;color:#fff;background:rgba(255,255,255,0.1)}
 .sec{padding:72px 24px}.wrap{max-width:1120px;margin:0 auto}
 .hd{text-align:center;margin-bottom:48px}
 .hd h2{font-family:"Songti SC",serif;font-size:28px;color:var(--green);letter-spacing:2px;margin-bottom:10px}
@@ -59,7 +68,7 @@ h1{font-family:"Songti SC",serif;font-size:clamp(26px,4.5vw,42px);color:var(--gr
 #tip{display:block;font-size:13px;color:var(--green);min-height:20px;margin-top:12px}
 footer{text-align:center;padding:32px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
 footer img{width:34px;height:34px;border-radius:6px;margin-bottom:8px;object-fit:cover}
-@media(max-width:640px){.links a:not(.cta){display:none}.hero{padding:48px 20px}.pimg{height:220px}}
+@media(max-width:640px){.links a:not(.cta){display:none}.hero{padding:60px 20px}.pimg{height:220px}}
 </style>
 </head>
 <body>
@@ -69,7 +78,6 @@ footer img{width:34px;height:34px;border-radius:6px;margin-bottom:8px;object-fit
 </div></header>
 
 <div class="hero">
-<img src="logo.png" alt="别馆Logo"><br>
 <span class="tag">江苏沭阳梅花鹿养殖 · 自然食补</span>
 <h1>别馆，鹿之精萃，硒之润养，<br>养就从容人生</h1>
 <p>汇集鹿萃食补品与植物硒蛋白，兼顾传统滋养理念与自然营养补给。适合崇尚天然、习惯长期做好日常养护的人群。</p>
